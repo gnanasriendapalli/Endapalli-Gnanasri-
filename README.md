@@ -48,8 +48,8 @@
 
 ### 📫 How to reach me
 
-- 💼 LinkedIn: [linkedin.com/in/YOUR-LINKEDIN]
-- 📧 Email: [YOUR-EMAIL@gmail.com]
+- 💼 LinkedIn:https://www.linkedin.com/in/gnanasri-reddy-endapalli-bb3600410?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- 📧 Email: [gnanasrireddy55@gmail.com]
 - 📍 Hyderabad, India
 
 ---
