@@ -1,109 +1,103 @@
 ![Banner](banner.png)
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00D4FF&center=true&vCenter=true&width=435&lines=Hi+%F0%9F%91%8B+I+am+Endapalli+Gnanasri;Python+Developer+%7C+DSA+Learner;B.Tech+AIML+Student;Building+Projects+with+Python+%26+AI" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00D4FF&center=true&vCenter=true&width=435&lines=B.Tech+AIML+Student;Python+Developer;Data+Structures+and+Algorithms" />
 </p>
 
 <p align="center">
-🚀 B.Tech AIML Student | Python Developer | DSA Learner | Building real projects with Python, Data Structures & AI
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/gnanasriendapalli"><img src="https://img.shields.io/badge/GITHUB-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/gnanasriendapalli"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 ---
 
-### 🙋‍♀️ About Me
-- 🎓 B.Tech - Artificial Intelligence & Machine Learning, Hyderabad
-- 🐍 Currently focused on **Python + Python DSA**
-- 💻 Learning by building projects, not just by watching tutorials
-- 🤖 Interested in AI, ML, Data Structures & Backend Development
-- 📍 Hyderabad, India
+### About Me
+
+I am Endapalli Gnanasri, a B.Tech student specializing in Artificial Intelligence and Machine Learning based in Hyderabad, India.
+
+I am currently focused on Python and Data Structures & Algorithms. I believe in learning through building projects and writing clean, structured code.
+
+I am interested in AI, Machine Learning, and Software Development, and I am working towards building a strong foundation for a career in technology.
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
-**Languages:**
-[Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-[Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-[SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+**Languages:** Python, Java, SQL
+**Tools & Platforms:** Git, GitHub, VS Code, MySQL
 
-**Tools:**
-[Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-[GitHub](https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white)
-[VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-00758F?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
 
 ---
 
-### 🐍 Python Projects
+### Python Projects
 
-| Project | What It Does | Tech |
+| Project | Description | Technologies |
 | :--- | :--- | :--- |
-| **🎓 Student Management System** | App to add, view, update and delete student details | Python, File Handling |
-| **🧮 Calculator App** | Simple + Scientific Calculator | Python, Tkinter |
-| **📝 To-Do List App** | App to add and track daily tasks | Python, Tkinter |
-| **🌦️ Weather App** | Shows weather by city name | Python, API |
-| **🔐 Password Generator** | Tool to generate strong passwords | Python, Random |
+| Student Management System | A system to manage student records with add, view, update and delete features | Python, File Handling |
+| Calculator Application | A desktop calculator with basic and scientific operations | Python, Tkinter |
+| To-Do List Application | A task management application to organize daily tasks | Python, Tkinter |
+| Weather Application | An application that displays weather information by city name using API | Python, API |
+| Password Generator | A tool to generate secure and random passwords | Python |
 
 ---
 
-### 📊 Python DSA Projects
+### Python DSA Projects
 
-| Project | What I Learned | Concepts |
+| Project | Focus Area | Concepts Covered |
 | :--- | :--- | :--- |
-| **📚 DSA Practice Repo** | Collection of 100+ solved DSA problems | Arrays, Strings |
-| **🔍 Sorting Visualizer** | Shows how Bubble, Selection, Merge Sort work | Sorting, Algorithms |
-| **📦 Stack & Queue App** | Implemented Stack / Queue with real-life example | Stack, Queue |
-| **🔗 Linked List Project** | Linked List creation, insertion, deletion | Linked List |
-| **🌳 Binary Tree Traversal** | Inorder, Preorder, Postorder traversal | Trees, Recursion |
+| DSA Practice Repository | Structured practice of core DSA problems | Arrays, Strings, Hashing |
+| Sorting Visualizer | Visualization of sorting algorithms and their working | Bubble, Selection, Merge Sort |
+| Stack and Queue Implementation | Implementation of Stack and Queue with practical examples | Stack, Queue |
+| Linked List Implementation | Implementation of Linked List operations | Insertion, Deletion, Traversal |
+| Binary Tree Traversal | Implementation of tree traversal techniques | Inorder, Preorder, Postorder, Recursion |
 
 ---
 
-### 🎯 My Goals
+### Goals
 
-**2026 Goals:**
-- ✅ Complete Python + Python DSA - 100+ Problems
-- 🔄 Build 5+ Python Projects & Upload to GitHub
-- 🔄 Learn Machine Learning & Build 2 ML Projects
-- 🎯 Get Internship in AI / Python Developer Role
-- 🎯 500+ Contributions on GitHub
-- 🎯 Crack Placements with Strong DSA
+**Short Term Goals:**
+- Strengthen Python and DSA with consistent practice
+- Build and document 5+ Python projects on GitHub
+- Learn Machine Learning fundamentals and build projects
 
 **Long Term Goal:**
-> To become a skilled **AI / ML Developer** who builds real-world products that help people.
+To become a skilled AI / ML Developer and contribute to meaningful, real-world software solutions.
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Stats
 
-[Stats](https://github-readme-stats.vercel.app/api?username=gnanasriendapalli&show_icons=true&theme=tokyonight&hide_border=true)
-[Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gnanasriendapalli&layout=compact&theme=tokyonight&hide_border=true)
-[Streak](https://github-readme-streak-stats.herokuapp.com/?user=gnanasriendapalli&theme=tokyonight&hide_border=true)
-
----
-
-### 🏆 GitHub Trophy
-
-[Trophy](https://github-profile-trophy.vercel.app/?username=gnanasriendapalli&theme=radical&no-frame=true&margin-w=4)
+![Stats](https://github-readme-stats.vercel.app/api?username=gnanasriendapalli&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gnanasriendapalli&layout=compact&theme=tokyonight&hide_border=true)
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=gnanasriendapalli&theme=tokyonight&hide_border=true)
 
 ---
 
-### 📫 Connect With Me
-- 📍 Hyderabad, India
-- 💼 LinkedIn: YOUR-LINKEDIN
-- 📧 Email: YOUR-EMAIL@gmail.com
+### GitHub Trophy
+
+![Trophy](https://github-profile-trophy.vercel.app/?username=gnanasriendapalli&theme=radical&no-frame=true&margin-w=4)
+
+---
+
+### Contact
+
+- Location: Hyderabad, India
+- LinkedIn: YOUR-LINKEDIN
+- Email: YOUR-EMAIL@gmail.com
 
 ---
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=FF69B4&center=true&vCenter=true&width=435&lines=Thank+You+For+Visiting+My+Profile+%F0%9F%99%8F;Let's+Connect+%26+Build+Together+%F0%9F%9A%80;Don't+Forget+To+Follow+Me+%E2%AD%90" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00D4FF&center=true&vCenter=true&width=435&lines=Thank+You+For+Visiting+My+Profile;Feel+Free+To+Connect" />
 </p>
 
-<p align="center"> Thanks for visiting my profile! 🙏 </p>
+<p align="center"> Thank you for visiting my profile. </p>
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=gnanasriendapalli&color=0e75b6&style=flat" />
 </p>
