@@ -1,88 +1,57 @@
-<div align="center">
-  <img src="banner.png" width="100%" />
-</div>
-
 <h1 align="center">Hi 👋, I'm Endapalli Gnanasri</h1>
-<h3 align="center">✨ B.Tech AIML | Aspiring AI Engineer | Hyderabad ✨</h3>
+<h3 align="center">B.Tech AIML Student | Aspiring AI Engineer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8A2BE2&center=true&vCenter=true&width=600&lines=Hello+World!+I'm+Gnanasri;AI+%7C+ML+%7C+Python+Developer;Turning+Ideas+into+Intelligent+Products;Code.+Learn.+Build.+Deploy.+" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Open_to-Internships-brightgreen?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Focus-AI%20%26%20ML-purple?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/From-Hyderabad%2C%20India-orange?style=for-the-badge" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00D4FF&center=true&vCenter=true&width=435&lines=Welcome+to+my+Profile!;I+love+to+Build+with+AI;Python+%7C+ML+%7C+AI+Learner" />
 </p>
 
 ---
 
-### 💫 About Me
+### 🙋‍♀️ About Me
 
-> I don't just learn AI, I build with it.
-
-🎓 **B.Tech - Artificial Intelligence & Machine Learning**
-🤖 Passionate about **Machine Learning, Python & Intelligent Systems**
-🚀 Currently building projects to turn my learning into real skills
-🌱 Learning: **Machine Learning | Deep Learning | Web Development**
-🎯 **Dream:** To become a top **AI / Software Engineer**
-💡 Belief: `Consistency beats Talent`
+- 🎓 B.Tech - **Artificial Intelligence & Machine Learning**, Hyderabad
+- 🌱 Currently learning **Python, Machine Learning, Web Development**
+- 💻 Interested in **AI, ML & Software Development**
+- 🎯 Goal - To become a skilled **AI / Software Engineer**
+- ⚡ Fun fact - I learn by building projects, not just by reading
 
 ---
 
-### 🛠️ My Tech Arsenal
+### 🛠️ Languages and Tools
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-00758F?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" />
 </p>
 
 ---
 
-### 🏆 GitHub Trophy & Stats
+### 📊 My GitHub Stats
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=gnanasriendapalli&theme=radical&no-frame=true&margin-w=4" />
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=gnanasriendapalli&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gnanasriendapalli&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gnanasriendapalli&show_icons=true&theme=radical&hide_border=true&count_private=true" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gnanasriendapalli&layout=compact&theme=radical&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gnanasriendapalli&theme=radical&hide_border=true" />
+<p align="left">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gnanasriendapalli&theme=tokyonight&hide_border=true" width="48%" />
 </p>
 
 ---
 
-### 🚀 What I'm Working On
+### 📫 How to reach me
 
-- 🔭 Currently working on **AI/ML Projects**
-- 🌱 Learning **Machine Learning & Deep Learning**
-- 👯 Looking to collaborate on **AI & Web Projects**
-- 💬 Ask me about **Python, Java, AI**
-
----
-
-### 📫 Let's Connect!
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+- 💼 LinkedIn: [linkedin.com/in/YOUR-LINKEDIN]
+- 📧 Email: [YOUR-EMAIL@gmail.com]
+- 📍 Hyderabad, India
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=gnanasriendapalli&label=Profile%20views&color=8A2BE2&style=flat" />
-</p>
-
-<h3 align="center">✨ "Dream Big, Code Bigger, Achieve Biggest" ✨</h3>
+<p align="center"> Thanks for visiting my profile! 🙏 </p>
