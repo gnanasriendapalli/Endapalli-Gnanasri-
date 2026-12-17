@@ -43,11 +43,11 @@
 
 | Project | What It Does | Tech |
 | :--- | :--- | :--- |
-| **🎓 Student Management System** | Student details add, view, update, delete chese app | Python, File Handling |
+| **🎓 Student Management System** | App to add, view, update and delete student details | Python, File Handling |
 | **🧮 Calculator App** | Simple + Scientific Calculator | Python, Tkinter |
-| **📝 To-Do List App** | Daily tasks add chesi track chese app | Python, Tkinter |
-| **🌦️ Weather App** | City peru isthe weather chupinche app | Python, API |
-| **🔐 Password Generator** | Strong passwords generate chese tool | Python, Random |
+| **📝 To-Do List App** | App to add and track daily tasks | Python, Tkinter |
+| **🌦️ Weather App** | Shows weather by city name | Python, API |
+| **🔐 Password Generator** | Tool to generate strong passwords | Python, Random |
 
 ---
 
@@ -55,9 +55,9 @@
 
 | Project | What I Learned | Concepts |
 | :--- | :--- | :--- |
-| **📚 DSA Practice Repo** | 100+ DSA problems solve chesina collection | Arrays, Strings |
-| **🔍 Sorting Visualizer** | Bubble, Selection, Merge sort ela work avuthundo chupisthundi | Sorting, Algorithms |
-| **📦 Stack & Queue App** | Stack / Queue ni real life example tho implement chesa | Stack, Queue |
+| **📚 DSA Practice Repo** | Collection of 100+ solved DSA problems | Arrays, Strings |
+| **🔍 Sorting Visualizer** | Shows how Bubble, Selection, Merge Sort work | Sorting, Algorithms |
+| **📦 Stack & Queue App** | Implemented Stack / Queue with real-life example | Stack, Queue |
 | **🔗 Linked List Project** | Linked List creation, insertion, deletion | Linked List |
 | **🌳 Binary Tree Traversal** | Inorder, Preorder, Postorder traversal | Trees, Recursion |
 
